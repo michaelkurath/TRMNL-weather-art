@@ -15,9 +15,9 @@ The weather location and the depicted scene are independent. Russikon's weather 
 | Small village | Van Gogh, Warhol, Picasso, Neutral |
 | Big city | Van Gogh, Warhol, Picasso, Neutral |
 | Mountain Lake | Van Gogh, Warhol, Picasso, Neutral |
-| [Coastal Lighthouse](artwork/frame/coastal-lighthouse/neutral) | Neutral |
+| Coastal Lighthouse | [Van Gogh](artwork/frame/coastal-lighthouse/van-gogh), [Neutral](artwork/frame/coastal-lighthouse/neutral) |
 
-Coastal Lighthouse uses Neutral for any **Artist** selection. On the other scenes, the same Artist menu is available. If Artist is left blank, saved choices from older versions still apply when available. Otherwise, the defaults are Van Gogh for Small Village and Big City, and Neutral for Mountain Lake.
+Choose **Van Gogh–inspired** for the painted lighthouse. Coastal Lighthouse uses Neutral for all other selections, including a blank Artist. On the other scenes, the same Artist menu is available. If Artist is left blank, saved choices from older versions still apply when available. Otherwise, the defaults are Van Gogh for Small Village and Big City, and Neutral for Mountain Lake.
 
 ## Artwork coverage
 
@@ -38,8 +38,9 @@ Each completed weather state has a 2560 × 1440 landscape JPEG and a 1440 × 256
 | Mountain Lake | Warhol | 8 of 8 | 8 of 8 |
 | Mountain Lake | Picasso | 8 of 8 | 8 of 8 |
 | Coastal Lighthouse | Neutral | 8 of 8 | 8 of 8 |
+| Coastal Lighthouse | Van Gogh | 8 of 8 | 8 of 8 |
 
-The collection contains **416 Frame JPEGs**. Coastal Lighthouse adds 32 Neutral images. Its landscape and portrait views were composed separately and upscaled to Frame resolution.
+The collection contains **448 Frame JPEGs**. Coastal Lighthouse has 32 images in each of its two styles. Its landscape and portrait views were composed separately and upscaled to Frame resolution.
 
 | Neutral night artwork | Small Village landscape | Small Village portrait | Mountain Lake landscape | Mountain Lake portrait |
 | --- | --- | --- | --- | --- |
