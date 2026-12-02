@@ -31,6 +31,11 @@
       {% assign artist = requested_artist %}
   {% endcase %}
 
+  {% if settings.scene == 'coastal-lighthouse' %}
+    {% assign scene = 'coastal-lighthouse' %}
+    {% assign artist = 'neutral' %}
+  {% endif %}
+
   {% assign condition = 'clear' %}
   {% assign wind_kmh = wind_speed | default: 0 | plus: 0 %}
   {% assign code = weather_code | append: '' %}

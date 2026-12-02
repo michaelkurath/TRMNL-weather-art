@@ -23,10 +23,11 @@ custom_fields:
   - Small village: village
   - Big city: city
   - Mountain Lake: mountain-lake
+  - Coastal Lighthouse: coastal-lighthouse
 - keyname: art_style
   field_type: select
   name: Artist
-  description: Pick a style to use across all scenes.
+  description: Coastal Lighthouse uses Neutral. Your artist choice applies to the other scenes.
   optional: true
   options:
   - Van Gogh–inspired: van-gogh

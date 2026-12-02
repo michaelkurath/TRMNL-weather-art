@@ -15,8 +15,9 @@ The weather location and the depicted scene are independent. Russikon's weather 
 | Small village | Van Gogh, Warhol, Picasso, Neutral |
 | Big city | Van Gogh, Warhol, Picasso, Neutral |
 | Mountain Lake | Van Gogh, Warhol, Picasso, Neutral |
+| [Coastal Lighthouse](artwork/frame/coastal-lighthouse/neutral) | Neutral |
 
-Use the same **Artist** menu for every scene. If Artist is left blank, saved choices from older versions still apply when available. Otherwise, the defaults are Van Gogh for Small Village and Big City, and Neutral for Mountain Lake.
+Coastal Lighthouse uses Neutral for any **Artist** selection. On the other scenes, the same Artist menu is available. If Artist is left blank, saved choices from older versions still apply when available. Otherwise, the defaults are Van Gogh for Small Village and Big City, and Neutral for Mountain Lake.
 
 ## Artwork coverage
 
@@ -36,8 +37,9 @@ Each completed weather state has a 2560 × 1440 landscape JPEG and a 1440 × 256
 | Mountain Lake | Van Gogh | 8 of 8 | 8 of 8 |
 | Mountain Lake | Warhol | 8 of 8 | 8 of 8 |
 | Mountain Lake | Picasso | 8 of 8 | 8 of 8 |
+| Coastal Lighthouse | Neutral | 8 of 8 | 8 of 8 |
 
-All four styles cover eight daytime and eight nighttime weather states in all three scenes, for **384 Frame JPEGs** across the two orientations.
+The collection contains **416 Frame JPEGs**. Coastal Lighthouse adds 32 Neutral images. Its landscape and portrait views were composed separately and upscaled to Frame resolution.
 
 | Neutral night artwork | Small Village landscape | Small Village portrait | Mountain Lake landscape | Mountain Lake portrait |
 | --- | --- | --- | --- | --- |
@@ -267,7 +269,7 @@ The Van Gogh compositions use directional brushwork. The Warhol diptychs repeat 
 
 ### Clear nights
 
-All supported scene and style combinations have clear-night artwork. It appears when Open-Meteo reports clear sky, night, and wind below 30 km/h. All three Neutral and Picasso-inspired scenes, plus Van Gogh–inspired Small Village and Mountain Lake, also have night artwork for overcast, fog, calm rain, windy rain, dry wind, snow and thunderstorm. Other combinations without dedicated nighttime artwork use the daytime image.
+Every supported scene and style has artwork for all eight nighttime conditions. The clear-night pair appears when Open-Meteo reports night, a clear to partly cloudy sky (codes 0–2), and a wind speed below 30 km/h.
 
 | Scene | Style | Landscape | Portrait |
 | --- | --- | --- | --- |
