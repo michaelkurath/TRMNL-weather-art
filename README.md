@@ -303,4 +303,6 @@ All four layouts preserve the artwork's aspect ratio. Full and quadrant layouts 
 
 The GitHub Sync source lives in `src/` at the repository root. When the plugin is linked to this repository in TRMNL, leave its folder setting blank. Use `trmnlp serve` for local preview. After editing the recipe, rebuild the import ZIP from the repository root with `zip -j dist/Weather_Art.zip src/*.liquid src/settings.yml`.
 
+Before publishing recipe or artwork changes, run `python3 scripts/check_integrity.py` from the repository root. It checks the Frame filename matrix (set in `SCENES` in the script) and verifies that the import ZIP matches `src/` byte-for-byte. If the ZIP contains obsolete files, remove the generated ZIP before rebuilding it.
+
 To set the plugin icon, download [weather-art-icon.png](artwork/weather-art-icon.png), click the current icon in the TRMNL private plugin settings, and select the PNG.
