@@ -27,7 +27,7 @@ custom_fields:
 - keyname: art_style
   field_type: select
   name: Artist
-  description: Coastal Lighthouse supports Van Gogh and Neutral. Other selections use Neutral for this scene.
+  description: All four styles are available for every scene. Coastal Lighthouse defaults to Neutral.
   optional: true
   options:
   - Van Gogh–inspired: van-gogh
