@@ -34,7 +34,7 @@
   {% if settings.scene == 'coastal-lighthouse' %}
     {% assign scene = 'coastal-lighthouse' %}
     {% assign artist = 'neutral' %}
-    {% if settings.art_style == 'van-gogh' or settings.art_style == 'picasso' %}
+    {% if settings.art_style == 'van-gogh' or settings.art_style == 'picasso' or settings.art_style == 'warhol' %}
       {% assign artist = settings.art_style %}
     {% endif %}
   {% endif %}
